@@ -1,1 +1,0 @@
-## Wellcome to Discord Verify
