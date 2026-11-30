@@ -1,8 +1,8 @@
-const clientid = '1538208360086638712'
-const clientsecret = 'ior0v5tuJXBE5tRlhwzmCDwcOyL-Ryuq'
-const token = 'MTUzODIwODM2MDA4NjYzODcxMg.GP6MZa.WTbJcTr2i-SuL8qxtu08uAR-QXWiJCmOePNJuw'
-const newRole = '1538282957674905672'; 
-const guildId = '1179148357940281544';
+const clientid = ''
+const clientsecret = 'io'
+const token = 'MTUzODIwODM2Mtu08uAR...'
+const newRole = ''; 
+const guildId = '';
 
 
 
